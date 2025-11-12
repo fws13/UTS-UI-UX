@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Tempat Wisata</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        h2 {
+            text-align: center;
+            font-weight: 600;
+        }
+        form {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 25px;
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 160px 1fr;
+            gap: 15px 10px;
+            align-items: center; 
+        }
+        label {
+            grid-column: 1 / 2; 
+            text-align: right;
+            font-weight: 600;
+        }
+
+        input[type="text"],
+        input[type="tel"],
+        input[type="email"],
+        input[type="url"],
+        select,
+        textarea {
+            grid-column: 2 / 3;
+            width: 100%;
+            padding: 9px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box; 
+        }
+
+        select#jenis {
+            width: auto; 
+            min-width: 120px;
+        }
+        
+        input#kontak,
+        input#hp,
+        input#email,
+        input#latlon {
+            max-width: 300px; 
+        }
+
+        textarea#deskripsi {
+            height: 90px;
+            resize: vertical;
+        }
+
+        .button-row {
+            grid-column: 2 / 3; 
+            display: flex; 
+            gap: 10px; 
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 10px 22px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background-color 0.2s;
+        }
+
+        button[type="submit"] {
+            background-color: #5a5a5a;
+            color: white;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #444;
+        }
+        
+        button[type="reset"] {
+            background-color: #f0f0f0; 
+            color: #333;
+            border: 1px solid #ccc;
+        }
+
+        button[type="reset"]:hover {
+            background-color: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Form Pendaftaran Tempat Wisata</h2>
+
+    <form action="#" method="post">
+
+        <label for="nama">Nama Tempat Wisata</label>
+        <input type="text" id="nama" name="nama_tempat">
+
+        <label for="jenis">Jenis Wisata</label>
+        <select id="jenis" name="jenis_wisata">
+            <option value="taman">Taman</option>
+            <option value="pantai">Pantai</option>
+            <option value="gunung">Gunung</option>
+            <option value="curug">Curug</option>
+            <option value="museum">Museum</option>
+        </select>
+
+        <label for="deskripsi">Deskripsi Wisata</label>
+        <textarea id="deskripsi" name="deskripsi"></textarea>
+
+        <label for="kontak">Kontak Person</label>
+        <input type="text" id="kontak" name="kontak_person">
+
+        <label for="hp">No HP/Telpon</label>
+        <input type="tel" id="hp" name="no_hp">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <label for="web">Alamat Web</label>
+        <input type="url" id="web" name="alamat_web">
+
+        <label for="alamat">Alamat Lengkap</label>
+        <input type="text" id="alamat" name="alamat_lengkap">
+
+        <label for="latlon">Latitude,Longitude</label>
+        <input type="text" id="latlon" name="lat_lon">
+
+        <label></label> 
+        <div class="button-row">
+            <button type="submit">Daftar</button>
+            <button type="reset">Batal</button>
+        </div>
+
+    </form>
+
+</body>
+</html>
